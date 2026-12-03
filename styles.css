@@ -315,3 +315,28 @@ legend{float:left;width:100%;font:400 1.6rem var(--serif);margin-bottom:12px}
 .ab-t span:last-child{top:calc(55% + 19vh - .02em)}
 @media (max-width:760px){.ab-marco{--mw:84vw;--mh:34vh}.ab-t{font-size:min(23vw,19vh)}.ab-t span:first-child{bottom:calc(45% + 17vh - .1em)}.ab-t span:last-child{top:calc(55% + 17vh)}}
 .ab-marco img{object-position:50% 58%}
+/* v4: más aire entre las palabras y la foto (la cola de la p se ve entera) */
+.ab-t span:first-child{bottom:calc(45% + 19vh + .26em)}
+.ab-t span:last-child{top:calc(55% + 19vh + .1em)}
+@media (max-width:760px){.ab-t span:first-child{bottom:calc(45% + 17vh + .26em)}.ab-t span:last-child{top:calc(55% + 17vh + .1em)}}
+/* v4: miniaturas en "Qué hacemos" */
+.sv-l a{grid-template-columns:84px minmax(0,1fr) minmax(0,1.3fr) 160px}
+.sv-i{width:84px;height:84px;border-radius:16px;overflow:hidden;box-shadow:0 10px 20px -14px rgba(0,0,0,.6);transition:transform .35s var(--ease)}
+.sv-i img{width:100%;height:100%;object-fit:cover}
+.sv-l a:hover .sv-i{transform:rotate(-4deg) scale(1.08)}
+@media (max-width:760px){.sv-l a{grid-template-columns:64px 1fr;gap:4px 14px}.sv-i{width:64px;height:64px;grid-row:span 3}.sv-t,.sv-d,.sv-c{grid-column:2}}
+/* floristería con galerías */
+.fl-i{grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:36px;align-items:start;padding:36px 0}
+.fl-t .fl-n{margin-bottom:12px}
+.fl-t p{color:var(--tinta2);margin-bottom:18px;max-width:42ch}
+.fl-g{display:grid;gap:10px}
+.fl-g figure{margin:0;border-radius:16px;overflow:hidden;background:var(--piedra2)}
+.fl-g img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;transition:transform .5s var(--ease)}
+.fl-g figure:hover img{transform:scale(1.04)}
+.fl-g6{grid-template-columns:repeat(3,1fr)}
+.fl-g4{grid-template-columns:repeat(4,1fr)}
+.fl-g3{grid-template-columns:repeat(3,1fr)}.fl-g3 img{aspect-ratio:4/3}
+.fl-g2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:860px){.fl-i{grid-template-columns:1fr;gap:16px}.fl-g6,.fl-g4{grid-template-columns:1fr 1fr}.fl-g3{grid-template-columns:1fr 1fr}.fl-g3 figure:first-child{grid-column:span 2}}
+.vi-fach{margin:18px 0 0;border-radius:20px;overflow:hidden}
+.vi-fach img{width:100%;aspect-ratio:16/9;object-fit:cover}
