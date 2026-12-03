@@ -302,3 +302,6 @@ legend{float:left;width:100%;font:400 1.6rem var(--serif);margin-bottom:12px}
 .sv-l a{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) 160px}
 .sv-c{justify-self:end}
 @media (max-width:760px){.ab-t{font-size:min(24vw,22vh);padding-top:96px}.ab-marco{--ci:30%}.sv-l a{grid-template-columns:1fr}.sv-c{justify-self:start}}
+.ab-marco img{object-position:50% 80%}
+.ab-t{font-size:min(19vw,23vh)}
+@media (max-height:760px) and (min-width:761px){.ab-marco{--ci:33%}}

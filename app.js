@@ -23,7 +23,7 @@
     var movil = function () { return innerWidth < 760; };
     tareas.push(function () {
       var p = prog(ab), e = cl(p / .62, 0, 1), k = 1 - Math.pow(1 - e, 2);
-      var cx0 = movil() ? 10 : 32, ci0 = movil() ? 30 : 31;
+      var cx0 = movil() ? 10 : 32, ci0 = movil() ? 30 : (innerHeight < 760 ? 33 : 31);
       marco.style.setProperty('--cx', (cx0 * (1 - k)).toFixed(2) + '%');
       marco.style.setProperty('--ci', (ci0 * (1 - k)).toFixed(2) + '%');
       marco.style.setProperty('--cr', (28 * (1 - k)).toFixed(1) + 'px');
