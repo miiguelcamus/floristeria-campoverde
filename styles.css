@@ -305,3 +305,13 @@ legend{float:left;width:100%;font:400 1.6rem var(--serif);margin-bottom:12px}
 .ab-marco img{object-position:50% 80%}
 .ab-t{font-size:min(19vw,23vh)}
 @media (max-height:760px) and (min-width:761px){.ab-marco{--ci:33%}}
+.ab-marco img{object-position:50% 62%}
+/* v3: el marco crece de verdad (se ve la foto entera desde el principio) */
+.ab-marco{clip-path:none;inset:auto;left:50%;top:var(--my,55%);width:var(--mw,46vw);height:var(--mh,38vh);transform:translate(-50%,-50%);border-radius:var(--cr,26px);overflow:hidden;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.ab-marco img{object-position:50% 70%;transform:none}
+.ab-t{display:block;padding:0;font-size:min(19vw,21vh)}
+.ab-t span{position:absolute;left:0;right:0;text-align:center}
+.ab-t span:first-child{bottom:calc(100% - 55% + 19vh - .12em)}
+.ab-t span:last-child{top:calc(55% + 19vh - .02em)}
+@media (max-width:760px){.ab-marco{--mw:84vw;--mh:34vh}.ab-t{font-size:min(23vw,19vh)}.ab-t span:first-child{bottom:calc(45% + 17vh - .1em)}.ab-t span:last-child{top:calc(55% + 17vh)}}
+.ab-marco img{object-position:50% 58%}

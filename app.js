@@ -23,11 +23,11 @@
     var movil = function () { return innerWidth < 760; };
     tareas.push(function () {
       var p = prog(ab), e = cl(p / .62, 0, 1), k = 1 - Math.pow(1 - e, 2);
-      var cx0 = movil() ? 10 : 32, ci0 = movil() ? 30 : (innerHeight < 760 ? 33 : 31);
-      marco.style.setProperty('--cx', (cx0 * (1 - k)).toFixed(2) + '%');
-      marco.style.setProperty('--ci', (ci0 * (1 - k)).toFixed(2) + '%');
-      marco.style.setProperty('--cr', (28 * (1 - k)).toFixed(1) + 'px');
-      marco.style.setProperty('--isc', (1.25 - .25 * k).toFixed(3));
+      var mw0 = movil() ? 84 : 46, mh0 = movil() ? 34 : 38;
+      marco.style.setProperty('--mw', (mw0 + (100 - mw0) * k).toFixed(2) + 'vw');
+      marco.style.setProperty('--mh', (mh0 + (100 - mh0) * k).toFixed(2) + 'vh');
+      marco.style.setProperty('--my', (55 - 5 * k).toFixed(2) + '%');
+      marco.style.setProperty('--cr', (26 * (1 - k)).toFixed(1) + 'px');
       t[0].style.setProperty('--sx', (-k * 30) + 'vw'); t[1].style.setProperty('--sx', (k * 30) + 'vw');
       t.forEach(function (s) { s.style.setProperty('--so', (1 - k).toFixed(2)); });
       var q = cl((p - .55) / .3, 0, 1);
